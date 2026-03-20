@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+pandas
+numpy
+scikit-learn
+reportlab
+python-multipart
+python-dotenv
