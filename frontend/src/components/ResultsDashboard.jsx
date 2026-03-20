@@ -3,6 +3,11 @@ import IncomeChart from './IncomeChart'
 import FactorBars from './FactorBars'
 import CoachingTips from './CoachingTips'
 import TrustBadge from './TrustBadge'
+import FinancialSummary from './FinancialSummary'
+import CreditProfile from './CreditProfile'
+import TransactionInsights from './TransactionInsights'
+import TrendAnalysis from './TrendAnalysis'
+import RecommendationPanel from './RecommendationPanel'
 
 export default function ResultsDashboard({ data, onReset }) {
   const handleDownload = async () => {
@@ -19,7 +24,7 @@ export default function ResultsDashboard({ data, onReset }) {
   }
 
   return (
-    <div style={{ maxWidth: '1000px', margin: '0 auto', padding: '32px 16px' }}>
+    <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '32px 16px' }}>
 
       {/* Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '32px', flexWrap: 'wrap', gap: '12px' }}>
@@ -47,10 +52,16 @@ export default function ResultsDashboard({ data, onReset }) {
         </div>
       </div>
 
-      {/* Score Card */}
+      {/* Primary Score Card */}
       <div style={{ marginBottom: '24px' }} className="fade-in">
         <ScoreCard data={data} />
       </div>
+
+      {/* Fredit Profile */}
+      <CreditProfile data={data} />
+
+      {/* Trend Analysis */}
+      <TrendAnalysis data={data} />
 
       {/* Charts */}
       {data.monthly_summary && Object.keys(data.monthly_summary).length > 0 && (
@@ -63,9 +74,18 @@ export default function ResultsDashboard({ data, onReset }) {
         </div>
       )}
 
+      {/* Transaction Insights */}
+      <TransactionInsights data={data} />
+
       {/* Factor Bars */}
       {data.factors && (
         <div style={{ marginBottom: '24px' }} className="fade-in">
+          <FactorBars factors={data.factors} />
+        </div>
+      )}
+
+      {/* Recommendation Panel */}
+      <RecommendationPanel data={data} /><div style={{ marginBottom: '24px' }} className="fade-in">
           <FactorBars factors={data.factors} />
         </div>
       )}
