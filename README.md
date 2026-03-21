@@ -169,7 +169,10 @@ in India — one UPI statement at a time*
 
 ## 📸 Project Output
 
-![GigScore Dashboard] (gigscore-ai/GigScore.png at main · Monikaa-sree/gigscore-ai)
-![Gigscore value] (
-![Gigscore Chart] (
-[!Gigscore Uniqueness] (
+![Gigscore Dashboard](https://github.com/Monikaa-sree/gigscore-ai/blob/main/Dashboard.png?raw=true)
+
+![Gigscore Value](https://github.com/Monikaa-sree/gigscore-ai/blob/main/GigScore.png?raw=true)
+
+![Gigscore Chart](https://github.com/Monikaa-sree/gigscore-ai/blob/main/Chart.png?raw=true)
+
+![Gigscore Uniqueness](https://github.com/Monikaa-sree/gigscore-ai/blob/main/Uniqueness.png?raw=true)
