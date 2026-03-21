@@ -165,3 +165,11 @@ Domain: FinTech — The Economic Fortress
 
 *GigScore AI — Giving financial identity to every gig worker 
 in India — one UPI statement at a time*
+
+
+## 📸 Project Output
+
+![GigScore Dashboard] (gigscore-ai/GigScore.png at main · Monikaa-sree/gigscore-ai)
+![Gigscore value] (
+![Gigscore Chart] (
+[!Gigscore Uniqueness] (
