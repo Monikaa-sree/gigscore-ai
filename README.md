@@ -147,12 +147,6 @@ Open `http://localhost:3000`
 
 ---
 
-## 🏆 Built For
-
-HackHustle 2.0 — Saveetha Engineering College
-Domain: FinTech — The Economic Fortress
-
----
 
 ## 🔮 Future Scope
 
